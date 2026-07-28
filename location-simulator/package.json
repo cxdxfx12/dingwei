@@ -1,0 +1,73 @@
+{
+  "name": "locationsim",
+  "version": "1.0.0",
+  "description": "iOS 定位模拟器 - 基于开发者模式的系统级定位修改工具",
+  "main": "electron/main.js",
+  "author": "LocationSim",
+  "license": "MIT",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && python server.py",
+    "build:frontend": "cd frontend && npm run build",
+    "build:electron": "electron-builder",
+    "build": "npm run build:frontend && npm run build:electron",
+    "start": "electron .",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "postinstall": "cd frontend && npm install"
+  },
+  "build": {
+    "appId": "com.locationsim.app",
+    "productName": "LocationSim",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "frontend/dist/**/*",
+      "backend/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "backend",
+        "to": "backend"
+      }
+    ],
+    "mac": {
+      "category": "public.app-category.developer-tools",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "icon": "electron/assets/icon.icns",
+      "hardenedRuntime": true,
+      "entitlements": "electron/entitlements.mac.plist",
+      "extendInfo": {
+        "NSLocationWhenInUseUsageDescription": "LocationSim 需要访问位置信息以提供定位模拟功能",
+        "com.apple.security.device.usb": true
+      }
+    },
+    "dmg": {
+      "title": "LocationSim",
+      "background": "electron/assets/dmg-background.png"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "electron/assets/icon.ico"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Development"
+    }
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "electron": "^32.0.0",
+    "electron-builder": "^24.13.0"
+  }
+}

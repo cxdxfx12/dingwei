@@ -1,0 +1,10 @@
+Package: com.locationsim.locationfaker
+Name: LocationFaker
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: 系统级 iOS 定位伪造插件 - 修改所有App读取的GPS坐标
+Maintainer: LocationSim
+Author: LocationSim
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Conflicts: any.other.location.spoofer

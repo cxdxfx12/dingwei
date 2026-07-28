@@ -1,0 +1,16 @@
+{
+    Filter = {
+        Bundles = (
+            "com.apple.locationd",
+            "com.apple.MapKitService",
+            "com.apple.springboard",
+        );
+        Executables = (
+            "locationd",
+        );
+        Classes = (
+            "CLLocationManager",
+            "CLLocation",
+        );
+    };
+}

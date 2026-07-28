@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Build output
+frontend/dist/
+release/
+*.dmg
+*.exe
+*.AppImage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Data files (may contain user data)
+backend/favorites.json
+
+# Environment
+.env
+.env.local

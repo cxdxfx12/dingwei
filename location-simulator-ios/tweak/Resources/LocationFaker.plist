@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>items</key>
+    <array>
+        <!-- 启用开关 -->
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <false/>
+            <key>defaults</key>
+            <string>com.locationsim.locationfaker</string>
+            <key>key</key>
+            <string>enabled</string>
+            <key>label</key>
+            <string>启用定位伪造</string>
+            <key>PostNotification</key>
+            <string>com.locationsim.locationfaker/configChanged</string>
+        </dict>
+
+        <!-- 模式 -->
+        <dict>
+            <key>cell</key>
+            <string>PSSegmentCell</string>
+            <key>default</key>
+            <string>fixed</string>
+            <key>defaults</key>
+            <string>com.locationsim.locationfaker</string>
+            <key>key</key>
+            <string>mode</string>
+            <key>label</key>
+            <string>伪造模式</string>
+            <key>validTitles</key>
+            <array>
+                <string>固定</string>
+                <string>路线</string>
+                <string>随机</string>
+            </array>
+            <key>validValues</key>
+            <array>
+                <string>fixed</string>
+                <string>route</string>
+                <string>random</string>
+            </array>
+            <key>PostNotification</key>
+            <string>com.locationsim.locationfaker/configChanged</string>
+        </dict>
+
+        <!-- 纬度 -->
+        <dict>
+            <key>cell</key>
+            <string>PSEditTextCell</string>
+            <key>default</key>
+            <string>31.230400</string>
+            <key>defaults</key>
+            <string>com.locationsim.locationfaker</string>
+            <key>key</key>
+            <string>latitude</string>
+            <key>label</key>
+            <string>纬度 (latitude)</string>
+            <key>keyboardType</key>
+            <string>decimalPad</string>
+            <key>PostNotification</key>
+            <string>com.locationsim.locationfaker/configChanged</string>
+        </dict>
+
+        <!-- 经度 -->
+        <dict>
+            <key>cell</key>
+            <string>PSEditTextCell</string>
+            <key>default</key>
+            <string>121.473700</string>
+            <key>defaults</key>
+            <string>com.locationsim.locationfaker</string>
+            <key>key</key>
+            <string>longitude</string>
+            <key>label</key>
+            <string>经度 (longitude)</string>
+            <key>keyboardType</key>
+            <string>decimalPad</string>
+            <key>PostNotification</key>
+            <string>com.locationsim.locationfaker/configChanged</string>
+        </dict>
+
+        <!-- 说明 -->
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>使用说明</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSTitleValueCell</string>
+            <key>label</key>
+            <string>工作原理</string>
+            <key>value</key>
+            <string>Hook CoreLocation 服务</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSTitleValueCell</string>
+            <key>label</key>
+            <string>适用范围</string>
+            <key>value</key>
+            <string>所有 App（系统级）</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSTitleValueCell</string>
+            <key>label</key>
+            <string>版本</string>
+            <key>value</key>
+            <string>1.0.0</string>
+        </dict>
+    </array>
+    <key>title</key>
+    <string>LocationFaker</string>
+</dict>
+</plist>
